@@ -1,0 +1,30 @@
+# WordPress
+wordpress_data/
+wp_data/
+wp-config.php
+wp-content/uploads/
+wp-content/backup-*
+wp-content/upgrade/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
